@@ -1,0 +1,32 @@
+{
+  "name": "@erp-modules/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities, components, and hooks for ERP modules",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "erp",
+    "modules",
+    "shared"
+  ],
+  "author": "LinearBits",
+  "license": "MIT",
+  "peerDependencies": {
+    "@tanstack/react-form": "^0.30.0",
+    "@tanstack/react-query": "^5.17.0",
+    "@tanstack/react-table": "^8.11.0",
+    "@tanstack/react-virtual": "^3.0.0",
+    "axios": "^1.6.5",
+    "lucide-react": "^0.309.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.6.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,8 @@
+export type StatusVariant = 'success' | 'error' | 'warning' | 'info' | 'default' | 'active' | 'inactive' | 'pending' | 'completed' | 'cancelled';
+export interface StatusBadgeProps {
+    status: string;
+    variant?: StatusVariant;
+    className?: string;
+}
+export declare function StatusBadge({ status, variant, className }: StatusBadgeProps): any;
+//# sourceMappingURL=StatusBadge.d.ts.map
