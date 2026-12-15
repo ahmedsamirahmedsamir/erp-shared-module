@@ -13,13 +13,13 @@ interface ModuleTabsProps {
     onTabChange: (tabId: string) => void;
     className?: string;
 }
-export declare function ModuleTabs({ tabs, activeTab, onTabChange, className }: ModuleTabsProps): any;
+export declare function ModuleTabs({ tabs, activeTab, onTabChange, className }: ModuleTabsProps): React.JSX.Element;
 interface TabPanelProps {
     children: React.ReactNode;
     activeTab: string;
     tabId: string;
     className?: string;
 }
-export declare function TabPanel({ children, activeTab, tabId, className }: TabPanelProps): any;
+export declare function TabPanel({ children, activeTab, tabId, className }: TabPanelProps): React.JSX.Element | null;
 export {};
 //# sourceMappingURL=ModuleTabs.d.ts.map

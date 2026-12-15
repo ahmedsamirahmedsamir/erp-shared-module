@@ -7,15 +7,15 @@ export interface FormFieldProps {
     children: React.ReactNode;
     className?: string;
 }
-export declare function FormField({ label, error, required, helpText, children, className, }: FormFieldProps): any;
+export declare function FormField({ label, error, required, helpText, children, className, }: FormFieldProps): React.JSX.Element;
 export interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
     error?: boolean;
 }
-export declare function Input({ className, error, ...props }: InputProps): any;
+export declare function Input({ className, error, ...props }: InputProps): React.JSX.Element;
 export interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {
     error?: boolean;
 }
-export declare function Textarea({ className, error, ...props }: TextareaProps): any;
+export declare function Textarea({ className, error, ...props }: TextareaProps): React.JSX.Element;
 export interface SelectProps extends React.SelectHTMLAttributes<HTMLSelectElement> {
     error?: boolean;
     options: Array<{
@@ -23,5 +23,5 @@ export interface SelectProps extends React.SelectHTMLAttributes<HTMLSelectElemen
         label: string;
     }>;
 }
-export declare function Select({ className, error, options, ...props }: SelectProps): any;
+export declare function Select({ className, error, options, ...props }: SelectProps): React.JSX.Element;
 //# sourceMappingURL=FormField.d.ts.map

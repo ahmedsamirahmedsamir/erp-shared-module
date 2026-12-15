@@ -1,5 +1,11 @@
 // Components
 export { LoadingSpinner } from './components/LoadingSpinner'
+export { ActionButtons } from './src/components/ActionButtons'
+export { ConfirmDialog } from './src/components/ConfirmDialog'
+export { EmptyState } from './src/components/EmptyState'
+export { FilterBar } from './src/components/FilterBar'
+export { StatusBadge } from './src/components/StatusBadge'
+export { TabContainer } from './src/components/TabContainer'
 export { DataTable } from './src/components/DataTable'
 export { ModuleDashboard } from './src/components/ModuleDashboard'
 export { ModuleTabs, TabPanel } from './src/components/ModuleTabs'

@@ -1,4 +1,4 @@
-import { useQuery, UseQueryOptions, UseQueryResult } from '@tanstack/react-query'
+import { keepPreviousData, useQuery, UseQueryOptions, UseQueryResult } from '@tanstack/react-query'
 import { api } from '../utils/api'
 
 /**
@@ -47,7 +47,7 @@ export function usePaginatedModuleQuery<TData = any>(
     [...queryKey, page.toString(), pageSize.toString(), JSON.stringify(filters)],
     `${endpoint}?${params}`,
     {
-      keepPreviousData: true,
+      placeholderData: keepPreviousData,
     }
   )
 }

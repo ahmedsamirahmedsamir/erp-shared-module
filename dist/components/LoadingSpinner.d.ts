@@ -3,8 +3,8 @@ export interface LoadingSpinnerProps {
     className?: string;
     text?: string;
 }
-export declare function LoadingSpinner({ size, className, text, }: LoadingSpinnerProps): any;
+export declare function LoadingSpinner({ size, className, text, }: LoadingSpinnerProps): import("react").JSX.Element;
 export declare function LoadingOverlay({ text }: {
     text?: string;
-}): any;
+}): import("react").JSX.Element;
 //# sourceMappingURL=LoadingSpinner.d.ts.map

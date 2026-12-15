@@ -1,4 +1,3 @@
-import React from 'react'
 import { Eye, Edit, Trash2, MoreHorizontal } from 'lucide-react'
 import { cn } from '../lib/utils'
 

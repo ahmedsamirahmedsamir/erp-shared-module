@@ -37,6 +37,6 @@ interface ModuleDashboardProps {
     defaultTab?: string;
     headerExtra?: React.ReactNode;
 }
-export declare function ModuleDashboard({ title, icon: Icon, description, kpis, actions, tabs, defaultTab, headerExtra, }: ModuleDashboardProps): any;
+export declare function ModuleDashboard({ title, icon: Icon, description, kpis, actions, tabs, defaultTab, headerExtra, }: ModuleDashboardProps): React.JSX.Element;
 export {};
 //# sourceMappingURL=ModuleDashboard.d.ts.map
