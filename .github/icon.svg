@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">Three connected modular tiles with a shared center</title>
+  <defs>
+    <linearGradient id="sky" x2=".74" y2="1">
+      <stop stop-color="#573570"/><stop offset="1" stop-color="#1c153c"/>
+    </linearGradient>
+    <linearGradient id="a" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#f1b7ff"/><stop offset="1" stop-color="#a36eff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#sky)" stroke="#f1b7ff" stroke-width="2" stroke-opacity=".5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 42V33Q13 13 34 13H55M73 115H94Q115 115 115 94V85" fill="none" stroke="#f1b7ff" stroke-width="2" opacity=".25"/>
+    <path d="M64 40V62M40 79L64 62L88 79" fill="none" stroke="#f7fcff" stroke-width="6"/><g transform="rotate(45 64 37)"><rect x="47" y="20" width="34" height="34" rx="9" fill="#5ef3dc" stroke="#1c153c" stroke-width="3"/></g><g transform="rotate(45 37 82)"><rect x="20" y="65" width="34" height="34" rx="9" fill="url(#a)" stroke="#1c153c" stroke-width="3"/></g><g transform="rotate(45 91 82)"><rect x="74" y="65" width="34" height="34" rx="9" fill="url(#a)" stroke="#1c153c" stroke-width="3"/></g><circle cx="64" cy="63" r="9" fill="#f7fcff" stroke="#1c153c" stroke-width="3"/><circle cx="64" cy="63" r="3" fill="#1c153c"/><g transform="translate(98 31) scale(0.8)"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z" fill="#f1b7ff"/></g>
+  </g>
+</svg>

@@ -1,4 +1,8 @@
+<img align="right" src=".github/icon.svg" width="84" height="84" alt="Three connected modular tiles with a shared center">
+
 # @erp-modules/shared
+
+[Discussions](https://github.com/ahmedsamirahmedsamir/erp-shared-module/discussions) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
 
 Shared utilities, components, and hooks for ERP modules.
 
