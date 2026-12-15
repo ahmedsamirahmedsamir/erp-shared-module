@@ -14,5 +14,5 @@ export interface TabContainerProps {
     onTabChange?: (tabId: string) => void;
     urlParam?: string;
 }
-export declare function TabContainer({ tabs, defaultTab, className, onTabChange, urlParam, }: TabContainerProps): any;
+export declare function TabContainer({ tabs, defaultTab, className, onTabChange, urlParam, }: TabContainerProps): React.JSX.Element;
 //# sourceMappingURL=TabContainer.d.ts.map

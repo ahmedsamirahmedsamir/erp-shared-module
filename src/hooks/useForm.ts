@@ -1,5 +1,4 @@
 import { useForm as useTanStackForm } from '@tanstack/react-form'
-import { zodValidator } from '@tanstack/zod-form-adapter'
 import { ZodSchema } from 'zod'
 
 export function useModuleForm<TFormData>(options: {

@@ -4,10 +4,10 @@ import axios, { AxiosInstance, AxiosRequestConfig } from 'axios'
 const getBaseURL = (): string => {
   if (typeof window !== 'undefined') {
     // Browser environment
-    return import.meta.env.VITE_API_URL || 'http://localhost:8081'
+    return (import.meta as ImportMeta & { env?: { VITE_API_URL?: string } }).env?.VITE_API_URL || 'http://localhost:8081'
   }
   // Server environment
-  return process.env.API_URL || 'http://localhost:8081'
+  return (globalThis as { process?: { env?: { API_URL?: string } } }).process?.env?.API_URL || 'http://localhost:8081'
 }
 
 // Create axios instance

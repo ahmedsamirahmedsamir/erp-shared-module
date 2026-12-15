@@ -4,5 +4,5 @@ export interface StatusBadgeProps {
     variant?: StatusVariant;
     className?: string;
 }
-export declare function StatusBadge({ status, variant, className }: StatusBadgeProps): any;
+export declare function StatusBadge({ status, variant, className }: StatusBadgeProps): import("react").JSX.Element;
 //# sourceMappingURL=StatusBadge.d.ts.map

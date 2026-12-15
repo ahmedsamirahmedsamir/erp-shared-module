@@ -9,5 +9,5 @@ export interface ActionButtonsProps {
     showMore?: boolean;
     className?: string;
 }
-export declare function ActionButtons({ onView, onEdit, onDelete, onMore, showView, showEdit, showDelete, showMore, className, }: ActionButtonsProps): any;
+export declare function ActionButtons({ onView, onEdit, onDelete, onMore, showView, showEdit, showDelete, showMore, className, }: ActionButtonsProps): import("react").JSX.Element;
 //# sourceMappingURL=ActionButtons.d.ts.map

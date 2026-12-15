@@ -1,3 +1,4 @@
+import React from 'react';
 import { ColumnDef } from '@tanstack/react-table';
 export interface DataTableProps<T> {
     data: T[];
@@ -11,5 +12,5 @@ export interface DataTableProps<T> {
     className?: string;
     isLoading?: boolean;
 }
-export declare function DataTable<T>({ data, columns, enableVirtualization, enablePagination, enableSorting, enableFiltering, enableExport, pageSize, className, isLoading, }: DataTableProps<T>): any;
+export declare function DataTable<T>({ data, columns, enableVirtualization, enablePagination, enableSorting, enableFiltering, enableExport, pageSize, className, isLoading, }: DataTableProps<T>): React.JSX.Element;
 //# sourceMappingURL=DataTable.d.ts.map

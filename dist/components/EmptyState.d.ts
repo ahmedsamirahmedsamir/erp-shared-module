@@ -9,5 +9,5 @@ export interface EmptyStateProps {
     };
     className?: string;
 }
-export declare function EmptyState({ icon: Icon, title, description, action, className, }: EmptyStateProps): any;
+export declare function EmptyState({ icon: Icon, title, description, action, className, }: EmptyStateProps): import("react").JSX.Element;
 //# sourceMappingURL=EmptyState.d.ts.map

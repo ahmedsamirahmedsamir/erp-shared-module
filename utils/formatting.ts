@@ -22,11 +22,11 @@ export function formatDate(
 ): string {
   const dateObj = typeof date === 'string' ? new Date(date) : date
 
-  const options: Intl.DateTimeFormatOptions = {
+  const options: Intl.DateTimeFormatOptions = ({
     short: { year: 'numeric', month: '2-digit', day: '2-digit' },
     long: { year: 'numeric', month: 'long', day: 'numeric' },
     full: { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' },
-  }[format]
+  } as const)[format]
 
   return new Intl.DateTimeFormat(locale, options).format(dateObj)
 }

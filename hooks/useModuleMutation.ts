@@ -24,6 +24,7 @@ export function useModuleMutation<TData = any, TVariables = any>({
   const queryClient = useQueryClient()
 
   return useMutation<TData, any, TVariables>({
+    ...options,
     mutationFn: async (variables: TVariables) => {
       let response
       
@@ -38,7 +39,8 @@ export function useModuleMutation<TData = any, TVariables = any>({
           response = await api.patch(endpoint, variables)
           break
         case 'DELETE':
-          response = await api.delete(endpoint)
+          const url = typeof variables === 'string' ? `${endpoint}/${encodeURIComponent(variables)}` : endpoint
+          response = await api.delete(url)
           break
         default:
           throw new Error(`Unsupported method: ${method}`)
@@ -46,7 +48,7 @@ export function useModuleMutation<TData = any, TVariables = any>({
 
       return response.data.data || response.data
     },
-    onSuccess: (data, variables, context) => {
+    onSuccess: (data, variables, result, context) => {
       // Invalidate specified queries
       invalidateQueries.forEach((queryKey) => {
         queryClient.invalidateQueries({ queryKey: [queryKey] })
@@ -58,17 +60,16 @@ export function useModuleMutation<TData = any, TVariables = any>({
       }
 
       // Call custom onSuccess if provided
-      options.onSuccess?.(data, variables, context)
+      options.onSuccess?.(data, variables, result, context)
     },
-    onError: (error: any, variables, context) => {
+    onError: (error: any, variables, result, context) => {
       // Show error toast
       const message = errorMessage || error.response?.data?.error || error.message || 'An error occurred'
       toast.error(message)
 
       // Call custom onError if provided
-      options.onError?.(error, variables, context)
+      options.onError?.(error, variables, result, context)
     },
-    ...options,
   })
 }
 
@@ -112,7 +113,7 @@ export function useDeleteMutation<TData = any>(
   invalidateQueries?: string[],
   successMessage: string = 'Deleted successfully'
 ) {
-  return useModuleMutation<TData, void>({
+  return useModuleMutation<TData, string | void>({
     endpoint,
     method: 'DELETE',
     invalidateQueries,
